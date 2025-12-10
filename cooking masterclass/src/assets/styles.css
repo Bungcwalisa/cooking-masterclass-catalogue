@@ -1,0 +1,59 @@
+:root {
+  --bg: #f7f8fa;
+  --muted: #6b7280;
+  --card: #ffffff;
+}
+
+html, body, #app {
+  height: 100%;
+}
+
+body {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: var(--bg);
+  color: #111827;
+  margin: 0;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  padding: 12px;
+}
+
+/* container */
+.app-container
+
+/* header */
+.site-header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.brand h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+/* general card */
+.card {
+  background: var(--card);
+  border-radius: 10px;
+}
+
+/* Utility */
+.muted { color: var(--muted); }
+
+/* Responsive two column handled in App.vue grid */
+
+/* small styling for forms, buttons */
+button { font-family: inherit; }
+
+/* Make buttons accessible */
+button:focus { outline: 2px solid #cfead6; outline-offset: 2px; }
+
+/* scrollbar tweak for cart list */
+.items-list::-webkit-scrollbar { width: 8px; }
+.items-list::-webkit-scrollbar-thumb { background: #e0e0e0; border-radius: 10px; }
+
+/* small screens adjust */
+@media (max-width: 800px) {
+  .brand h1 { font-size: 1.2rem; }
+}
